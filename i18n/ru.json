@@ -1,0 +1,16 @@
+{
+  "name": "Монитор GPU",
+  "description": "Виджеты загрузки, температуры и памяти GPU в стиле встроенного виджета ЦП.",
+  "widget_name": "GPU",
+  "variant_default": "Обычный",
+  "variant_circle": "Круг",
+  "variant_graph": "График",
+  "set_sine_wave": "Волновая шкала",
+  "set_line_thickness": "Толщина шкалы",
+  "set_updates_per_minute": "Обновлений графика в минуту",
+  "avg": "Сред.",
+  "peak": "Пик",
+  "err_exec": "Требуется разрешение на выполнение команд.",
+  "err_unavailable": "nvidia-smi недоступен.",
+  "err_bad_data": "nvidia-smi вернул некорректные данные GPU."
+}
