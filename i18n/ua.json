@@ -1,0 +1,16 @@
+{
+  "name": "Монітор GPU",
+  "description": "Віджети завантаження, температури та пам'яті GPU у стилі вбудованого віджета ЦП.",
+  "widget_name": "GPU",
+  "variant_default": "Звичайний",
+  "variant_circle": "Коло",
+  "variant_graph": "Графік",
+  "set_sine_wave": "Хвильова шкала",
+  "set_line_thickness": "Товщина шкали",
+  "set_updates_per_minute": "Оновлень графіка за хвилину",
+  "avg": "Серед.",
+  "peak": "Пік",
+  "err_exec": "Потрібен дозвіл на виконання команд.",
+  "err_unavailable": "nvidia-smi недоступний.",
+  "err_bad_data": "nvidia-smi повернув некоректні дані GPU."
+}

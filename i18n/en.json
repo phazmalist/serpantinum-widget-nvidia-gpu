@@ -1,0 +1,16 @@
+{
+  "name": "GPU monitor",
+  "description": "GPU utilization, temperature and memory widgets in the built-in CPU widget styles.",
+  "widget_name": "GPU",
+  "variant_default": "Default",
+  "variant_circle": "Circle",
+  "variant_graph": "Graph",
+  "set_sine_wave": "Wave gauge",
+  "set_line_thickness": "Gauge thickness",
+  "set_updates_per_minute": "Graph samples per minute",
+  "avg": "Avg",
+  "peak": "Peak",
+  "err_exec": "Run commands permission is required.",
+  "err_unavailable": "nvidia-smi is unavailable.",
+  "err_bad_data": "nvidia-smi returned unavailable GPU data."
+}
